@@ -1,5 +1,3 @@
-# DevOps
-
 ## Setup New Box
 
 #### Create Deploy User
