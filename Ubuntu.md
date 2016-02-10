@@ -9,6 +9,9 @@ Important to not use Root for ssh and running services. Use another user (deploy
 ### Setup Postgres
 [Install PG and create user](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04)
 
+### Dump and Restore
+[PG docs](http://www.postgresql.org/docs/9.5/static/backup-dump.html)
+
 ## Deploy Rails
 
 ### With Capistrano, Puma, Nginx
