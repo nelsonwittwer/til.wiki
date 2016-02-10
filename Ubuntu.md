@@ -1,0 +1,11 @@
+# Ubuntu
+
+## Setup New Box
+
+### Create Deploy User
+[Create Deploy User / Disable Root SSH](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
+Important to not use Root for ssh and running services. Use another user (deploy) instead.
+
+### Setup Postgres
+[Install PG and create user](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04)
+
