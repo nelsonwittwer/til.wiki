@@ -19,3 +19,17 @@ Important to not use Root for ssh and running services. Use another user (deploy
 
 #### Dump and Restore
 [PG docs](http://www.postgresql.org/docs/9.5/static/backup-dump.html)
+
+#### SCP
+
+Copy the file "foobar.txt" from a remote host to the local host
+
+```bash
+$ scp your_username@remotehost.edu:foobar.txt /some/local/directory
+```
+
+Copy the file "foobar.txt" from the local host to a remote host
+
+```bash
+$ scp foobar.txt your_username@remotehost.edu:/some/remote/directory
+```
