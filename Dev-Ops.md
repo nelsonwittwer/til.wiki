@@ -2,20 +2,20 @@
 
 ## Setup New Box
 
-### Create Deploy User
+#### Create Deploy User
 [Create Deploy User / Disable Root SSH](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 Important to not use Root for ssh and running services. Use another user (deploy) instead.
 
-### Setup Postgres
+#### Setup Postgres
 [Install PG and create user](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04)
 
 
 ## Deploy Rails
 
-### With Capistrano, Puma, Nginx
+#### With Capistrano, Puma, Nginx
 [Digital Ocean Guide](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
 
 ## Business Continuity
 
-### Dump and Restore
+#### Dump and Restore
 [PG docs](http://www.postgresql.org/docs/9.5/static/backup-dump.html)
